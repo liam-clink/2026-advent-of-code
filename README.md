@@ -1,0 +1,1 @@
+This is my attempt at the 2026 advent of code, hoping to shake off the rust from not coding in the latter year or so of grad school, and familiarize myself with modern C++.
